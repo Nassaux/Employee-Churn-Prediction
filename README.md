@@ -2,6 +2,10 @@
 **Salifort Motors | February 2026**  
 **Author:** Antoine Nassaux  
 
+Capstone project for the Google Advanced Data Analytics Certificate, using the public [HR Analytics dataset on Kaggle](https://www.kaggle.com/datasets/mfaisalqureshi/hr-analytics-and-job-prediction) (Salifort Motors is a fictional company). **Notebook:** [`salifort_motors_employee_retention_model.ipynb`](salifort_motors_employee_retention_model.ipynb)
+
+![Executive summary](Executive%20Summary%20Img.png)
+
 ---
 
 ## 🔎 Project Overview
